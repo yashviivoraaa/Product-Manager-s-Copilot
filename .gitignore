@@ -1,3 +1,9 @@
 # ignore heavy ML artifacts
 checkpoints/
 models/
+
+# ignore local DB files
+*.db
+
+# ignore IDE settings
+.idea/
