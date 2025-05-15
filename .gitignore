@@ -1,0 +1,3 @@
+# ignore heavy ML artifacts
+checkpoints/
+models/

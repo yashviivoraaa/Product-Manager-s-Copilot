@@ -1,0 +1,5 @@
+.main { background:#fafafa; }
+.hero { text-align:center;padding:2rem 1rem; }
+.hero h1 { font-size:3rem; }
+.feature-card {border:1px solid #ddd;border-radius:8px;padding:1rem;margin-bottom:1rem;}
+.cta-btn {background:#ff4b4b;color:#fff;padding:0.75rem 2rem;border-radius:4px;text-decoration:none;}
